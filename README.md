@@ -48,10 +48,22 @@ I'm a 2nd-year Computer Engineering student at Southeast Asia University, studyi
 </details>
 
 <details>
+<summary>Frameworks</summary>
+  
+- React
+- Flutter
+- Express
+- Gin/Fiber
+- FastAPI
+  
+</details>
+
+<details>
 <summary>Tools</summary>
   
-- Flutter
-- Postman
 - Git
+- Postman
+- Supabase
+- DBeaver
   
 </details>
